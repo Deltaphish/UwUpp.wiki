@@ -62,6 +62,6 @@ wetuwn c
 foo(2,3) eqwuall twoo 5
 
 [Printing]
-nuzzels 10
-nuzzels var
-nuzzels "Hewwo"
+nuzzels(10)
+nuzzels(var)
+nuzzels("Hewwo")
